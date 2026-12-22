@@ -19,11 +19,12 @@ const experiences = [
     company: "Hewlett Packard Enterprise",
     location: "Sunnyvale, California",
     role: "Data Science Intern",
-    period: "June 2026 - Present",
+    period: "June 2026 - September 2026",
     logo: logoHpe,
     achievements: [
-      "Designing NetEndure, a configuration-aware agent that maps L2/L3 topology, classifies active protocols, and generates longevity test scenarios from real network configs",
-      "Building trigger bucketization, seeded randomization, and post-trigger validation logic to test protocol health, traffic stability, and system resilience over long-duration runs",
+      "Built STRIDE, an autonomous agent on Junos MCP to discover L2/L3 topology, generate randomized, functionally aware scenarios, and execute conflict-aware parallel triggers with deterministic replay, ensuring reproducible issue detection, cutting test runtime by 90% (hours to minutes), and generating instant blast-radius impact reports.",
+      "Executed conflict-aware parallel triggers across distributed network nodes with deterministic replay for trigger validation, ensuring reproducible issue detection and cutting test cycle time from hours to minutes.",
+      "Engineered adaptive campaign orchestration with PostgreSQL-backed episodic memory, automated cross-run comparison, and LLM post-run analysis to enable self-improving long-duration testing, driving customer focused development.",
     ],
   },
   {
@@ -60,6 +61,17 @@ const experiences = [
 ];
 
 const researchExperience = [
+  {
+    company: "University of California Davis - UC Davis Health",
+    location: "Sacramento, California",
+    role: "Graduate Student Researcher",
+    period: "October 2026 - March 2027",
+    logo: logoUCDavis,
+    achievements: [
+      "Built AggieBrain, an agentic platform that segments gray/white matter and detects amyloid plaques and tau tangles on neuropathology whole-slide images from one chat request, reporting lesion counts per tissue region. A Qwen 3.5 9B agent calls tools through a deny-first policy gate, repairs plans the validator rejects, and a second-model critic can block bad plans (FastAPI, PostgreSQL, React).",
+      "Cut per-slide segmentation time 8x (4,557 s to 568 s) by reading a validated lower-resolution pyramid level instead of full resolution. Served the LLM to concurrent users at 2.7x single-slot throughput and cut time to first token in long chats from 7 s to 0.2 s with KV-cache-aware prompt ordering.",
+    ],
+  },
   {
     company: "Accelerated, Secure, and Energy-Efficient Computing Lab (ASEEC)",
     location: "University of California, Davis, California",

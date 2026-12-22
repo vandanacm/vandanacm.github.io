@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <defs>
+    <pattern id="rows" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)"><path d="M0 0V14" stroke="#F8F5D9" stroke-opacity=".25" stroke-width="3"/></pattern>
+  </defs>
+  <path fill="#153D30" d="M0 0h960v560H0z"/>
+  <g transform="translate(290 -70) rotate(15 400 300)">
+    <path fill="#7E9F47" d="M0 0h220v235H0z"/>
+    <path fill="#C5AC57" d="M235 0h220v140H235z"/>
+    <path fill="#437B4D" d="M235 155h220v250H235z"/>
+    <path fill="#96AE59" d="M470 0h240v260H470z"/>
+    <path fill="#AF9948" d="M0 250h220v190H0z"/>
+    <path fill="#507F47" d="M0 455h220v220H0z"/>
+    <path fill="#CDBE79" d="M235 420h220v250H235z"/>
+    <path fill="#8FA451" d="M470 275h240v400H470z"/>
+    <path fill="url(#rows)" d="M0 0h710v675H0z"/>
+    <path d="M245 165h200v230H245z" stroke="#DDF4B4" stroke-width="4" stroke-dasharray="14 7"/>
+    <circle cx="345" cy="280" r="15" fill="#EBF7C7"/>
+    <circle cx="345" cy="280" r="34" stroke="#EBF7C7" stroke-opacity=".5" stroke-width="2"/>
+  </g>
+  <path fill="#153D30" fill-opacity=".9" d="M0 0h315v560H0z"/>
+  <text x="42" y="90" fill="#C7DDA8" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">FIELD INTELLIGENCE</text>
+  <text x="40" y="162" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="49" font-weight="700">Maize</text>
+  <text x="40" y="220" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="49" font-weight="700">Runner</text>
+  <path d="M42 253h60" stroke="#C5AC57" stroke-width="4"/>
+  <text x="42" y="305" fill="#E3EACE" font-family="Arial, sans-serif" font-size="20">Satellite imagery.</text>
+  <text x="42" y="335" fill="#E3EACE" font-family="Arial, sans-serif" font-size="20">Agentic insights.</text>
+  <circle cx="49" cy="420" r="7" fill="#96AE59"/>
+  <text x="68" y="426" fill="#E3EACE" font-family="Arial, sans-serif" font-size="17">Silage corn</text>
+  <circle cx="49" cy="457" r="7" fill="#C5AC57"/>
+  <text x="68" y="463" fill="#E3EACE" font-family="Arial, sans-serif" font-size="17">Grain corn</text>
+</svg>

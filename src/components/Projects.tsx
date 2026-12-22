@@ -14,8 +14,16 @@ import resumeClassifierImg from "@/assets/project-resume-classifier.jpg";
 import hospitalSchedulingImg from "@/assets/project-hospital-scheduling.jpg";
 import cowmunityCareImg from "@/assets/project-cowmunitycare.jpg";
 import clarifiImg from "@/assets/project-clarifi.jpg";
+import maizeRunnerImg from "@/assets/project-maize-runner.svg";
 
 const projects = [
+  {
+    title: "Maize Runner",
+    description: "Built a satellite-based classifier (Sentinel-1/2, LightGBM) that tells silage from grain cornfields at the field level, reaching balanced accuracy of about 0.88-0.90 on held-out California counties, and added a multi-agent system on NVIDIA Nemotron (nvidia/nemotron-3.5-lightning-30b-a3b) in which per-county agents use tools over current and historic data to debate and explain each decision; placed third in the NVIDIA Nemotron Track at Hack the Harvest ($150 in Brev credits).",
+    image: maizeRunnerImg,
+    tags: ["Sentinel-1/2", "LightGBM", "NVIDIA Nemotron", "Multi-Agent AI", "Satellite Imagery"],
+    year: "2026",
+  },
   {
     title: "CowmunityCare",
     description: "Voice-first intake platform for people new to Davis who need help finding care, housing, food, or everyday support. Users can speak, sign, or type in their own language, and CowmunityCare turns the conversation into a structured record with urgency flags, appointment details, and local resources they can actually reach.",
