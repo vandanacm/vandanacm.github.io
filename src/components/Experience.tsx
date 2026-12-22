@@ -144,7 +144,7 @@ const education = [
     location: "Davis, California",
     degree: "Master of Science, Electrical and Computer Engineering (ML Track)",
     period: "2025 - 2026",
-    gpa: "3.92/4.0",
+    gpa: "3.93/4.0",
     logo: logoUCDavis,
     coursework: ["Practical AI", "Sensorimotor Learning", "Unsupervised Learning", "Big Data & High Performance for Advanced Statistical Computing", "Modelling & Optimization in Computer Engineering", "Neurally Inspired Algorithms & Architectures", "Introduction to Neuroengineering", "Visual Analytics", "Applied Research in ML/AI"],
     activities: [
