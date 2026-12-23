@@ -4,6 +4,7 @@ import { Briefcase, GraduationCap, FlaskConical, Microscope } from "lucide-react
 import { useRef, useEffect, useState } from "react";
 import logoOptum from "@/assets/logo-optum.png";
 import logoUCDavis from "@/assets/logo-ucdavis-new.png";
+import logoUCDavisHealth from "@/assets/logo-uc-davis-health.png.asset.json";
 import logoVIT from "@/assets/logo-vit.png";
 import logoAmbher from "@/assets/ambher-logo.png";
 import logoSkykrafts from "@/assets/skykrafts-logo.png";
@@ -66,7 +67,7 @@ const researchExperience = [
     location: "Sacramento, California",
     role: "Graduate Student Researcher",
     period: "October 2026 - March 2027",
-    logo: logoUCDavis,
+    logo: logoUCDavisHealth.url,
     achievements: [
       "Built AggieBrain, an agentic platform that segments gray/white matter and detects amyloid plaques and tau tangles on neuropathology whole-slide images from one chat request, reporting lesion counts per tissue region. A Qwen 3.5 9B agent calls tools through a deny-first policy gate, repairs plans the validator rejects, and a second-model critic can block bad plans (FastAPI, PostgreSQL, React).",
       "Cut per-slide segmentation time 8x (4,557 s to 568 s) by reading a validated lower-resolution pyramid level instead of full resolution. Served the LLM to concurrent users at 2.7x single-slot throughput and cut time to first token in long chats from 7 s to 0.2 s with KV-cache-aware prompt ordering.",
