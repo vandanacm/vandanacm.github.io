@@ -17,10 +17,26 @@ import clarifiImg from "@/assets/project-clarifi.jpg";
 import maizeRunnerImg from "@/assets/project-maize-runner.svg";
 import aggieBrainImg from "@/assets/project-aggiebrain.png.asset.json";
 
-const projects = [
+type Project = {
+  title: string;
+  description?: string;
+  bullets?: string[];
+  image: string;
+  tags: string[];
+  year: string;
+  websiteUrl?: string;
+  demoUrl?: string;
+  githubUrl?: string;
+};
+
+const projects: Project[] = [
   {
     title: "AggieBrain",
-    description: "Built an agentic platform for gray/white matter segmentation and amyloid plaque and tau tangle detection on neuropathology whole-slide images. A Qwen 3.5 9B agent uses validated tool calls and a second-model critic to report lesion counts by tissue region.",
+    bullets: [
+      "Developed AggieBrain, a centralized digital neuropathology research platform at UC Davis connecting datasets, machine learning tools, and publications across four academic institutions.",
+      "Structured and curated research resources covering 10 human brain studies, 1,000+ reported whole-slide images, and approximately 80,000 expert annotations to support computational pathology research.",
+      "Analyzed user engagement through Google Analytics 4, tracking 567 active users and 508 resource page views across domestic and international audiences.",
+    ],
     image: aggieBrainImg.url,
     tags: ["Qwen 3.5 9B", "Agentic AI", "FastAPI", "PostgreSQL", "React", "Neuropathology"],
     year: "2026",
@@ -169,7 +185,15 @@ const Projects = () => {
                   <CardTitle className="font-sans text-card-foreground group-hover:text-primary transition-colors duration-300">{project.title}</CardTitle>
                   <span className="text-xs text-muted-foreground font-medium px-2 py-1 bg-secondary/50 rounded-md">{project.year}</span>
                 </div>
-                <CardDescription className="text-sm leading-relaxed">{project.description}</CardDescription>
+                {project.bullets ? (
+                  <ul className="text-sm leading-relaxed text-muted-foreground list-disc pl-4 space-y-1.5">
+                    {project.bullets.map((bullet, bulletIndex) => (
+                      <li key={bulletIndex}>{bullet}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <CardDescription className="text-sm leading-relaxed">{project.description}</CardDescription>
+                )}
               </CardHeader>
               <CardContent>
                 <div className="flex flex-wrap gap-2">
