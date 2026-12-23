@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Code2, Palette, Smartphone, Globe, Microscope } from "lucide-react";
+import { Code2, Palette, Smartphone, Globe } from "lucide-react";
 import { useRef, useEffect, useState } from "react";
 
 const skills = [
@@ -23,17 +23,6 @@ const skills = [
     title: "Data & Security",
     description: "SQL, ChromaDB, Prisma Compute, HIPAA Compliance, Blockchain, IoT Systems",
   },
-];
-
-const researchSkills = [
-  "Website Development",
-  "Research Data Curation",
-  "Information Architecture",
-  "Google Analytics 4",
-  "Digital Pathology",
-  "Machine Learning Research Infrastructure",
-  "Scientific Communication",
-  "Cross-functional Collaboration",
 ];
 
 const Skills = () => {
@@ -91,29 +80,6 @@ const Skills = () => {
             </Card>
           ))}
         </div>
-
-        <Card className="mt-6 border-border bg-gradient-card backdrop-blur-sm">
-          <CardContent className="p-6">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="inline-flex p-3 bg-gradient-hero rounded-full shadow-tech-glow">
-                <Microscope className="w-6 h-6 text-primary-foreground" />
-              </div>
-              <h3 className="font-sans text-xl font-bold text-card-foreground">
-                Research & Platform Skills
-              </h3>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {researchSkills.map((skill, skillIndex) => (
-                <span
-                  key={skillIndex}
-                  className="px-3 py-1 text-xs font-medium bg-primary/5 text-primary border border-primary/20 rounded-full hover:bg-primary/10 transition-colors duration-300"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
-          </CardContent>
-        </Card>
       </div>
     </section>
   );
