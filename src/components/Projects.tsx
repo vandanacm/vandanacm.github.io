@@ -15,8 +15,17 @@ import hospitalSchedulingImg from "@/assets/project-hospital-scheduling.jpg";
 import cowmunityCareImg from "@/assets/project-cowmunitycare.jpg";
 import clarifiImg from "@/assets/project-clarifi.jpg";
 import maizeRunnerImg from "@/assets/project-maize-runner.svg";
+import aggieBrainImg from "@/assets/project-aggiebrain.png.asset.json";
 
 const projects = [
+  {
+    title: "AggieBrain",
+    description: "Built an agentic platform for gray/white matter segmentation and amyloid plaque and tau tangle detection on neuropathology whole-slide images. A Qwen 3.5 9B agent uses validated tool calls and a second-model critic to report lesion counts by tissue region.",
+    image: aggieBrainImg.url,
+    tags: ["Qwen 3.5 9B", "Agentic AI", "FastAPI", "PostgreSQL", "React", "Neuropathology"],
+    year: "2026",
+    websiteUrl: "https://aggiebrain.sf.ucdavis.edu/",
+  },
   {
     title: "Maize Runner",
     description: "Built a satellite-based classifier (Sentinel-1/2, LightGBM) that tells silage from grain cornfields at the field level, reaching balanced accuracy of about 0.88-0.90 on held-out California counties, and added a multi-agent system on NVIDIA Nemotron (nvidia/nemotron-3.5-lightning-30b-a3b) in which per-county agents use tools over current and historic data to debate and explain each decision; placed third in the NVIDIA Nemotron Track at Hack the Harvest ($150 in Brev credits).",
@@ -129,6 +138,14 @@ const Projects = () => {
                   className="w-full h-56 object-cover transition-transform duration-500 group-hover:scale-110 group-hover:rotate-1"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-center pb-4 gap-2">
+                  {project.websiteUrl && (
+                    <Button size="sm" variant="secondary" className="shadow-lg" asChild>
+                      <a href={project.websiteUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="w-4 h-4 mr-2" />
+                        Website
+                      </a>
+                    </Button>
+                  )}
                   {project.demoUrl && (
                     <Button size="sm" variant="secondary" className="shadow-lg" asChild>
                       <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
