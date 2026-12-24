@@ -35,11 +35,8 @@ const projects: Project[] = [
     image: aggieBrainImg.url,
     tags: [
       "Website Development",
-      "Research Data Curation",
-      "Information Architecture",
+      "Research Data Curation and Infrastructure",
       "Google Analytics 4",
-      "Digital Pathology",
-      "Machine Learning Research Infrastructure",
       "Scientific Communication",
     ],
     year: "2026",
@@ -49,7 +46,7 @@ const projects: Project[] = [
     title: "Maize Runner",
     description: "Built a satellite-based classifier (Sentinel-1/2, LightGBM) that tells silage from grain cornfields at the field level, reaching balanced accuracy of about 0.88-0.90 on held-out California counties, and added a multi-agent system on NVIDIA Nemotron (nvidia/nemotron-3.5-lightning-30b-a3b) in which per-county agents use tools over current and historic data to debate and explain each decision; placed third in the NVIDIA Nemotron Track at Hack the Harvest ($150 in Brev credits).",
     image: maizeRunnerImg,
-    tags: ["Sentinel-1/2", "LightGBM", "NVIDIA Nemotron", "Multi-Agent AI", "Satellite Imagery"],
+    tags: ["Data Classification", "LightGBM", "NVIDIA Nemotron", "Multi-Agent AI", "Satellite Imagery"],
     year: "2026",
   },
   {
