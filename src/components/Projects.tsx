@@ -19,8 +19,7 @@ import aggieBrainImg from "@/assets/project-aggiebrain.png.asset.json";
 
 type Project = {
   title: string;
-  description?: string;
-  bullets?: string[];
+  description: string;
   image: string;
   tags: string[];
   year: string;
@@ -32,11 +31,7 @@ type Project = {
 const projects: Project[] = [
   {
     title: "AggieBrain",
-    bullets: [
-      "Developed AggieBrain, a centralized digital neuropathology research platform at UC Davis connecting datasets, machine learning tools, and publications across four academic institutions.",
-      "Structured and curated research resources covering 10 human brain studies, 1,000+ reported whole-slide images, and approximately 80,000 expert annotations to support computational pathology research.",
-      "Analyzed user engagement through Google Analytics 4, tracking 567 active users and 508 resource page views across domestic and international audiences.",
-    ],
+    description: "Developed AggieBrain, a centralized digital neuropathology research platform at UC Davis connecting datasets, machine learning tools, and publications across four academic institutions. Structured and curated research resources covering 10 human brain studies, 1,000+ reported whole-slide images, and approximately 80,000 expert annotations to support computational pathology research. Analyzed user engagement through Google Analytics 4, tracking 567 active users and 508 resource page views across domestic and international audiences.",
     image: aggieBrainImg.url,
     tags: [
       "Website Development",
@@ -46,7 +41,6 @@ const projects: Project[] = [
       "Digital Pathology",
       "Machine Learning Research Infrastructure",
       "Scientific Communication",
-      "Cross-functional Collaboration",
     ],
     year: "2026",
     websiteUrl: "https://aggiebrain.sf.ucdavis.edu/",
@@ -194,15 +188,7 @@ const Projects = () => {
                   <CardTitle className="font-sans text-card-foreground group-hover:text-primary transition-colors duration-300">{project.title}</CardTitle>
                   <span className="text-xs text-muted-foreground font-medium px-2 py-1 bg-secondary/50 rounded-md">{project.year}</span>
                 </div>
-                {project.bullets ? (
-                  <ul className="text-sm leading-relaxed text-muted-foreground list-disc pl-4 space-y-1.5">
-                    {project.bullets.map((bullet, bulletIndex) => (
-                      <li key={bulletIndex}>{bullet}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  <CardDescription className="text-sm leading-relaxed">{project.description}</CardDescription>
-                )}
+                <CardDescription className="text-sm leading-relaxed">{project.description}</CardDescription>
               </CardHeader>
               <CardContent>
                 <div className="flex flex-wrap gap-2">
