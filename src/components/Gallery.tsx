@@ -12,7 +12,7 @@ import gallery5 from "@/assets/gallery/gallery-5.jpg";
 import gallery6 from "@/assets/gallery/gallery-6.jpg";
 import gallery7 from "@/assets/gallery/gallery-7.jpg";
 import gallery8 from "@/assets/gallery/gallery-8.jpg";
-import gallery9 from "@/assets/gallery/gallery-9.jpg";
+import hpeCampus from "@/assets/gallery/hpe-campus.png.asset.json";
 import gallery10 from "@/assets/gallery/gallery-10.jpg";
 import vitTechTower from "@/assets/gallery/vit-tech-tower.jpg";
 
@@ -25,7 +25,7 @@ const galleryImages = [
   { src: gallery6, alt: "UC Davis Sign" },
   { src: gallery7, alt: "San Francisco Skyline" },
   { src: gallery8, alt: "Harvard Yard" },
-  { src: gallery9, alt: "Mountain View" },
+  { src: hpeCampus.url, alt: "At Hewlett Packard Enterprise" },
   { src: gallery10, alt: "Lake Tahoe" },
 ];
 
